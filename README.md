@@ -86,25 +86,34 @@ Dashboard - Visão do Cliente
 
 Dashboard - Visão do Gestor
 
-https://github.com/user-attachments/assets/04e24f25-aa82-4d04-8828-26b613b08065
+
+https://github.com/user-attachments/assets/1b802f6f-c059-4708-ab07-420b1d28907d
+
 
 Notificações e Chat em tempo real
 
-https://github.com/user-attachments/assets/50e53f98-b02e-4260-b0f6-92f30d97575d
+https://github.com/user-attachments/assets/2a2dce00-e4c7-4a4b-9a56-276760868008
 
-https://github.com/user-attachments/assets/d1b4ce34-eefe-419f-92fa-999625f0f52c
+
+https://github.com/user-attachments/assets/fea5a3cb-22af-4907-8b3f-60d8af856320
+
 
 Abertura de chamado
 
-https://github.com/user-attachments/assets/3e121b32-ff9d-4a01-b4e3-55f2ce328580
+https://github.com/user-attachments/assets/19350d9b-cbfe-40d4-9eeb-170b39231c4b
+
 
 Busca chamado não atribuído -> Atribuição de chamado -> Definição de categoria
 
-https://github.com/user-attachments/assets/4d4c11dd-3ba3-4a2a-b891-965eb23c3103
+
+https://github.com/user-attachments/assets/1555f43f-c5ef-47d3-bf1a-840ae0b34bb4
+
 
 Resposta ao chamado -> Mudança de status
 
-https://github.com/user-attachments/assets/c17532cf-c684-47da-a6c8-650d7c3531b0
+
+https://github.com/user-attachments/assets/25269692-6a47-48c6-adc4-fc2b43e9d320
+
 
 ---
 
@@ -129,5 +138,3 @@ src/
 │   └── styles/             # theme.css.ts, tokens, badge-base.css.ts
 └── layout/                 # AppShell, Subheading, Navbar
 ```
-
-- [ ] Rodar `yarn install --frozen-lockfile`, `yarn lint` e `yarn build` para garantir que o projeto está íntegro.
