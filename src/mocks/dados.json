@@ -1,0 +1,484 @@
+{
+  "meta": {
+    "tenant": "HelpDesk Demo",
+    "gerado_em": "2027-01-15T12:00:00Z",
+    "agora": "2027-01-15T12:00:00Z",
+    "observacao": "Datas em UTC. Para efeito de prazos, considere que o momento atual é o valor de 'agora'.",
+    "status_possiveis": [
+      "aberto",
+      "em_atendimento",
+      "aguardando_cliente",
+      "resolvido",
+      "fechado"
+    ],
+    "prioridades": ["baixa", "media", "alta", "critica"]
+  },
+
+  "grupos": [
+    {
+      "id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b",
+      "nome": "Infraestrutura",
+      "gestor_id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+    },
+    {
+      "id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c",
+      "nome": "Aplicações",
+      "gestor_id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+    }
+  ],
+
+  "categorias": [
+    {
+      "id": "c1a2b3c4-d5e6-4f7a-8b9c-0d1e2f3a4b5c",
+      "nome": "Acesso e senhas",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+    },
+    {
+      "id": "c2b3c4d5-e6f7-4a8b-9c0d-1e2f3a4b5c6d",
+      "nome": "E-mail",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+    },
+    {
+      "id": "a8f3148b-c2e2-4cfe-8372-cd3af28c152e",
+      "nome": "Rede e VPN",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+    },
+    {
+      "id": "aec98fc2-35ca-456b-9ab0-80a49c2c04fe",
+      "nome": "Estação de trabalho",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+    },
+    {
+      "id": "669afda2-c5eb-4114-a43b-c9e1953ad8fd",
+      "nome": "ERP",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c"
+    },
+    {
+      "id": "95fa262b-0176-464a-98cc-7d2c7a45f212",
+      "nome": "CRM",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c"
+    },
+    {
+      "id": "40a24021-f222-471f-aeb0-0a21852327b8",
+      "nome": "Relatórios e BI",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c"
+    },
+    {
+      "id": "06527c03-d7ab-4d58-82a5-d6333b7dd24d",
+      "nome": "Integrações",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c"
+    }
+  ],
+
+  "sla": [
+    {
+      "prioridade": "critica",
+      "primeira_resposta_horas": 1,
+      "resolucao_horas": 4
+    },
+    {
+      "prioridade": "alta",
+      "primeira_resposta_horas": 2,
+      "resolucao_horas": 8
+    },
+    {
+      "prioridade": "media",
+      "primeira_resposta_horas": 8,
+      "resolucao_horas": 24
+    },
+    {
+      "prioridade": "baixa",
+      "primeira_resposta_horas": 24,
+      "resolucao_horas": 72
+    }
+  ],
+
+  "usuarios": [
+    {
+      "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+      "nome": "Helena Prado",
+      "email": "helena.prado@demo.example",
+      "perfil": "gestor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "grupos_ids": [
+        "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b",
+        "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c"
+      ]
+    },
+    {
+      "id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+      "nome": "Otávio Reis",
+      "email": "otavio.reis@demo.example",
+      "perfil": "consultor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+    },
+    {
+      "id": "36bf28e4-1712-4a55-843d-a1eea9eb1b20",
+      "nome": "Bianca Torres",
+      "email": "bianca.torres@demo.example",
+      "perfil": "consultor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+    },
+    {
+      "id": "d3233d05-b55e-4e68-9f01-38a6b24dc683",
+      "nome": "Caio Esteves",
+      "email": "caio.esteves@demo.example",
+      "perfil": "consultor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+    },
+    {
+      "id": "c9945b9a-73cd-4c5a-a9ea-86245242d1a4",
+      "nome": "Lívia Braga",
+      "email": "livia.braga@demo.example",
+      "perfil": "consultor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Manaus",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+    },
+    {
+      "id": "8e6fe8df-8d37-4828-aa8a-08e1a4d864a3",
+      "nome": "Marcelo Quintela",
+      "email": "marcelo.quintela@demo.example",
+      "perfil": "consultor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+    },
+    {
+      "id": "c1b2a3d4-e5f6-4a7b-8c9d-1e2f3a4b5c6d",
+      "nome": "Aline Farias",
+      "email": "aline.farias@demo.example",
+      "perfil": "consultor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c"
+    },
+    {
+      "id": "c2c3b4e5-f6a7-4b8c-9d0e-2f3a4b5c6d7e",
+      "nome": "Rodrigo Vale",
+      "email": "rodrigo.vale@demo.example",
+      "perfil": "consultor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c"
+    },
+    {
+      "id": "da94d843-e6e2-4623-9578-3edddf00f3ed",
+      "nome": "Tânia Pires",
+      "email": "tania.pires@demo.example",
+      "perfil": "consultor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c"
+    },
+    {
+      "id": "f1148f4d-c8fb-4fe5-9fbf-6d61b3d278fb",
+      "nome": "Vitor Azevedo",
+      "email": "vitor.azevedo@demo.example",
+      "perfil": "consultor",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c"
+    },
+    {
+      "id": "d1e2f3a4-b5c6-4d7e-8f9a-0b1c2d3e4f5a",
+      "nome": "Sofia Nogueira",
+      "email": "sofia.nogueira@clientealfa.example",
+      "perfil": "cliente",
+      "locale": "pt-PT",
+      "zoneinfo": "Europe/Lisbon",
+      "empresa": "Alfa Seguros"
+    },
+    {
+      "id": "d2f3a4b5-c6d7-4e8f-9a0b-1c2d3e4f5a6b",
+      "nome": "Diogo Marques",
+      "email": "diogo.marques@clientealfa.example",
+      "perfil": "cliente",
+      "locale": "pt-PT",
+      "zoneinfo": "Europe/Lisbon",
+      "empresa": "Alfa Seguros"
+    },
+    {
+      "id": "89fc6af6-578a-4657-897c-2dae8290feb5",
+      "nome": "Fernanda Lopes",
+      "email": "fernanda.lopes@clientebeta.example",
+      "perfil": "cliente",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "empresa": "Beta Comércio Ltda"
+    },
+    {
+      "id": "a39b2ea0-5ea4-4d76-814d-3615f131e00c",
+      "nome": "Gustavo Neves",
+      "email": "gustavo.neves@clientegama.example",
+      "perfil": "cliente",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Recife",
+      "empresa": "Gama Indústria"
+    },
+    {
+      "id": "5bdee6b2-1645-474b-9161-44d3983a2d55",
+      "nome": "Patrícia Loureiro",
+      "email": "patricia.loureiro@clientedelta.example",
+      "perfil": "cliente",
+      "locale": "pt-PT",
+      "zoneinfo": "Europe/Lisbon",
+      "empresa": "Delta Serviços"
+    },
+    {
+      "id": "bf35a62a-fa68-4106-9f5b-5e9d400e8dc1",
+      "nome": "Henrique Matos",
+      "email": "henrique.matos@clientedelta.example",
+      "perfil": "cliente",
+      "locale": "pt-PT",
+      "zoneinfo": "Europe/Lisbon",
+      "empresa": "Delta Serviços"
+    },
+    {
+      "id": "6c0242c1-fbd6-4756-96cf-bbd833cd7953",
+      "nome": "Camila Fontes",
+      "email": "camila.fontes@clienteepsilon.example",
+      "perfil": "cliente",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "empresa": "Epsilon Varejo"
+    },
+    {
+      "id": "7beccea2-8b2f-4363-9c55-29c8dc965b3e",
+      "nome": "Rafael Duarte",
+      "email": "rafael.duarte@clienteepsilon.example",
+      "perfil": "cliente",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "empresa": "Epsilon Varejo"
+    },
+    {
+      "id": "425f4a5f-ef34-473c-9508-2e153a27f9e5",
+      "nome": "Isabela Rocha",
+      "email": "isabela.rocha@clientezeta.example",
+      "perfil": "cliente",
+      "locale": "en-US",
+      "zoneinfo": "America/Chicago",
+      "empresa": "Zeta Logistics"
+    },
+    {
+      "id": "f671f260-c7a9-4732-818c-a96c6458d89a",
+      "nome": "Thiago Barros",
+      "email": "thiago.barros@clientebeta.example",
+      "perfil": "cliente",
+      "locale": "pt-BR",
+      "zoneinfo": "America/Sao_Paulo",
+      "empresa": "Beta Comércio Ltda"
+    }
+  ],
+
+  "chamados": [
+    {
+      "id": "e1f2a3b4-c5d6-4e7f-8a9b-0c1d2e3f4a5b",
+      "numero": 20001,
+      "titulo": "Pedido de acesso para nova colaboradora",
+      "descricao": "Precisamos de acesso ao sistema para a nova analista.",
+      "categoria_id": "c1a2b3c4-d5e6-4f7a-8b9c-0d1e2f3a4b5c",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b",
+      "prioridade": "media",
+      "status": "fechado",
+      "solicitante_id": "d1e2f3a4-b5c6-4d7e-8f9a-0b1c2d3e4f5a",
+      "responsavel_id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+      "aberto_em": "2026-12-01T08:00:00Z",
+      "atualizado_em": "2026-12-03T18:00:00Z",
+      "primeira_resposta_em": "2026-12-01T10:00:00Z",
+      "prazo_primeira_resposta": "2026-12-01T16:00:00Z",
+      "prazo_resolucao": "2026-12-02T08:00:00Z",
+      "sla_pausado": false,
+      "resolvido_em": "2026-12-02T12:00:00Z",
+      "fechado_em": "2026-12-03T09:00:00Z"
+    },
+    {
+      "id": "e2a3b4c5-d6e7-4f8a-9b0c-1d2e3f4a5b6c",
+      "numero": 20002,
+      "titulo": "Anexos não abrem no webmail",
+      "descricao": "Anexos PDF retornam erro de download.",
+      "categoria_id": "c2b3c4d5-e6f7-4a8b-9c0d-1e2f3a4b5c6d",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b",
+      "prioridade": "alta",
+      "status": "fechado",
+      "solicitante_id": "89fc6af6-578a-4657-897c-2dae8290feb5",
+      "responsavel_id": "36bf28e4-1712-4a55-843d-a1eea9eb1b20",
+      "aberto_em": "2026-12-05T09:30:00Z",
+      "atualizado_em": "2026-12-06T15:00:00Z",
+      "primeira_resposta_em": "2026-12-05T11:00:00Z",
+      "prazo_primeira_resposta": "2026-12-05T11:30:00Z",
+      "prazo_resolucao": "2026-12-05T17:30:00Z",
+      "sla_pausado": false,
+      "resolvido_em": "2026-12-05T20:00:00Z",
+      "fechado_em": "2026-12-06T10:00:00Z"
+    },
+    {
+      "id": "b1b53bed-7163-465d-a2e8-3badc8707ead",
+      "numero": 20003,
+      "titulo": "VPN cai a cada 10 minutos",
+      "descricao": "Conexão VPN instável no escritório remoto.",
+      "categoria_id": "a8f3148b-c2e2-4cfe-8372-cd3af28c152e",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b",
+      "prioridade": "critica",
+      "status": "resolvido",
+      "solicitante_id": "a39b2ea0-5ea4-4d76-814d-3615f131e00c",
+      "responsavel_id": "d3233d05-b55e-4e68-9f01-38a6b24dc683",
+      "aberto_em": "2026-12-10T13:00:00Z",
+      "atualizado_em": "2026-12-10T18:30:00Z",
+      "primeira_resposta_em": "2026-12-10T13:45:00Z",
+      "prazo_primeira_resposta": "2026-12-10T14:00:00Z",
+      "prazo_resolucao": "2026-12-10T17:00:00Z",
+      "sla_pausado": false,
+      "resolvido_em": "2026-12-10T16:30:00Z",
+      "fechado_em": null
+    },
+    {
+      "id": "3fd6c579-cfeb-4f3b-bf54-081dd3c9954b",
+      "numero": 20004,
+      "titulo": "Notebook superaquecendo",
+      "descricao": "Notebook desliga sozinho durante reuniões.",
+      "categoria_id": "aec98fc2-35ca-456b-9ab0-80a49c2c04fe",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b",
+      "prioridade": "media",
+      "status": "em_atendimento",
+      "solicitante_id": "5bdee6b2-1645-474b-9161-44d3983a2d55",
+      "responsavel_id": "c9945b9a-73cd-4c5a-a9ea-86245242d1a4",
+      "aberto_em": "2026-12-12T09:00:00Z",
+      "atualizado_em": "2026-12-12T15:00:00Z",
+      "primeira_resposta_em": "2026-12-12T12:00:00Z",
+      "prazo_primeira_resposta": "2026-12-12T17:00:00Z",
+      "prazo_resolucao": "2026-12-13T09:00:00Z",
+      "sla_pausado": false,
+      "resolvido_em": null,
+      "fechado_em": null
+    },
+    {
+      "id": "0fe49790-6e47-4328-bf81-d2a7028ce07c",
+      "numero": 20005,
+      "titulo": "Erro ao gerar relatório mensal",
+      "descricao": "Relatório de vendas falha ao consolidar dados.",
+      "categoria_id": "40a24021-f222-471f-aeb0-0a21852327b8",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c",
+      "prioridade": "alta",
+      "status": "aguardando_cliente",
+      "solicitante_id": "6c0242c1-fbd6-4756-96cf-bbd833cd7953",
+      "responsavel_id": "c1b2a3d4-e5f6-4a7b-8c9d-1e2f3a4b5c6d",
+      "aberto_em": "2026-12-14T10:00:00Z",
+      "atualizado_em": "2026-12-14T16:00:00Z",
+      "primeira_resposta_em": "2026-12-14T11:30:00Z",
+      "prazo_primeira_resposta": "2026-12-14T12:00:00Z",
+      "prazo_resolucao": "2026-12-14T18:00:00Z",
+      "sla_pausado": true,
+      "resolvido_em": null,
+      "fechado_em": null
+    },
+    {
+      "id": "286ed51e-a151-40af-b6fb-95cec092e5b7",
+      "numero": 20006,
+      "titulo": "Integração de pagamento não envia webhook",
+      "descricao": "Fornecedor não recebe notificações de pedido pago.",
+      "categoria_id": "06527c03-d7ab-4d58-82a5-d6333b7dd24d",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c",
+      "prioridade": "critica",
+      "status": "aberto",
+      "solicitante_id": "d2f3a4b5-c6d7-4e8f-9a0b-1c2d3e4f5a6b",
+      "responsavel_id": null,
+      "aberto_em": "2026-12-15T08:00:00Z",
+      "atualizado_em": "2026-12-15T08:00:00Z",
+      "primeira_resposta_em": null,
+      "prazo_primeira_resposta": "2026-12-15T09:00:00Z",
+      "prazo_resolucao": "2026-12-15T12:00:00Z",
+      "sla_pausado": false,
+      "resolvido_em": null,
+      "fechado_em": null
+    },
+    {
+      "id": "662ed593-7d5e-474f-b2c3-0b98ba67660d",
+      "numero": 20007,
+      "titulo": "Campo obrigatório não aparece no cadastro",
+      "descricao": "Formulário de cliente omite campo de documento.",
+      "categoria_id": "95fa262b-0176-464a-98cc-7d2c7a45f212",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c",
+      "prioridade": "media",
+      "status": "aberto",
+      "solicitante_id": "7beccea2-8b2f-4363-9c55-29c8dc965b3e",
+      "responsavel_id": null,
+      "aberto_em": "2026-12-15T10:30:00Z",
+      "atualizado_em": "2026-12-15T10:30:00Z",
+      "primeira_resposta_em": null,
+      "prazo_primeira_resposta": "2026-12-15T18:30:00Z",
+      "prazo_resolucao": "2026-12-16T10:30:00Z",
+      "sla_pausado": false,
+      "resolvido_em": null,
+      "fechado_em": null
+    },
+    {
+      "id": "a1e007c2-5875-4b1a-8f7c-23322666bf29",
+      "numero": 20008,
+      "titulo": "Solicitação de instalação de software",
+      "descricao": "Instalar ferramenta de design na estação da equipe.",
+      "categoria_id": "aec98fc2-35ca-456b-9ab0-80a49c2c04fe",
+      "grupo_id": "6f1c2a7e-3b4d-4e5f-8a9b-0c1d2e3f4a5b",
+      "prioridade": "baixa",
+      "status": "aguardando_cliente",
+      "solicitante_id": "425f4a5f-ef34-473c-9508-2e153a27f9e5",
+      "responsavel_id": "8e6fe8df-8d37-4828-aa8a-08e1a4d864a3",
+      "aberto_em": "2026-12-13T14:00:00Z",
+      "atualizado_em": "2026-12-14T09:00:00Z",
+      "primeira_resposta_em": "2026-12-13T20:00:00Z",
+      "prazo_primeira_resposta": "2026-12-14T14:00:00Z",
+      "prazo_resolucao": "2026-12-16T14:00:00Z",
+      "sla_pausado": true,
+      "resolvido_em": null,
+      "fechado_em": null
+    },
+    {
+      "id": "c032a2b1-35c6-483d-a383-0824785f009d",
+      "numero": 20009,
+      "titulo": "Dados divergentes entre CRM e sistema de gestão",
+      "descricao": "Valores de oportunidade não batem entre sistemas.",
+      "categoria_id": "669afda2-c5eb-4114-a43b-c9e1953ad8fd",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c",
+      "prioridade": "media",
+      "status": "em_atendimento",
+      "solicitante_id": "f671f260-c7a9-4732-818c-a96c6458d89a",
+      "responsavel_id": "c2c3b4e5-f6a7-4b8c-9d0e-2f3a4b5c6d7e",
+      "aberto_em": "2026-12-11T11:00:00Z",
+      "atualizado_em": "2026-12-12T16:00:00Z",
+      "primeira_resposta_em": "2026-12-11T19:00:00Z",
+      "prazo_primeira_resposta": "2026-12-11T19:00:00Z",
+      "prazo_resolucao": "2026-12-12T11:00:00Z",
+      "sla_pausado": false,
+      "resolvido_em": null,
+      "fechado_em": null
+    },
+    {
+      "id": "95e3794e-4960-4455-9e01-3c12ee837dc4",
+      "numero": 20010,
+      "titulo": "Painel de indicadores desatualizado",
+      "descricao": "Dashboard mostra dados de dois dias atrás.",
+      "categoria_id": "40a24021-f222-471f-aeb0-0a21852327b8",
+      "grupo_id": "7a2d3b8f-4c5e-4f6a-9b0c-1d2e3f4a5b6c",
+      "prioridade": "alta",
+      "status": "fechado",
+      "solicitante_id": "bf35a62a-fa68-4106-9f5b-5e9d400e8dc1",
+      "responsavel_id": "da94d843-e6e2-4623-9578-3edddf00f3ed",
+      "aberto_em": "2026-12-02T08:30:00Z",
+      "atualizado_em": "2026-12-04T17:00:00Z",
+      "primeira_resposta_em": "2026-12-02T09:45:00Z",
+      "prazo_primeira_resposta": "2026-12-02T10:30:00Z",
+      "prazo_resolucao": "2026-12-02T16:30:00Z",
+      "sla_pausado": false,
+      "resolvido_em": "2026-12-03T14:00:00Z",
+      "fechado_em": "2026-12-04T09:00:00Z"
+    }
+  ]
+}
