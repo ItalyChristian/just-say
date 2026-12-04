@@ -91,9 +91,7 @@ yarn start
 
 ## Gaps conhecidos
 
-- **WebSocket não integrado.** A tabela e os KPIs são atualizados apenas no carregamento inicial. A integração de eventos em tempo real ficou para uma próxima iteração.
 - **Redistribuição de chamados não implementada.** O botão "Redistribuir Chamados" existe no `TeamWorkload`, mas está desabilitado.
-- **Formulário de abertura de chamado não implementado.** A base de componentes está pronta, mas a tela de criação ainda não foi construída.
 - **Testes automatizados não configurados.** Recomenda-se rodar `yarn lint` e `yarn build` para validar o projeto.
 - **Paginação client-side.** A tabela pagina no frontend (10/25/50 itens por página). Em produção, a paginação deveria vir da API.
 
