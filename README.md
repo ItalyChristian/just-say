@@ -87,7 +87,6 @@ yarn start
 - **TanStack Query para estado de servidor.** O `useTickets()`, `useUsers()` e `useCategories()` compartilham cache entre as telas, eliminando `useEffect` de fetch e requisições duplicadas.
 - **Data de referência centralizada.** Todo cálculo de SLA usa o `meta.agora` do JSON (via `useReferenceDate()`), garantindo que os prazos sejam calculados com o "relógio oficial" do sistema, e não com a data real do navegador.
 - **Autenticação simulada com `sessionStorage`.** A tela inicial permite selecionar um perfil (gestor, consultor ou cliente). A sessão por aba permite testar dois perfis simultaneamente; o roteamento por perfil é centralizado em `app/dashboard/page.tsx`.
-- **WebSocket planejado.** A estrutura está preparada para receber eventos em tempo real (`chamado.aberto`, `status.alterado`, `mensagem.adicionada`), mas a integração não foi concluída nesta versão.
 
 ## Gaps conhecidos
 
