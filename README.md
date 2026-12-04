@@ -4,6 +4,26 @@ Sistema de help desk para gestão de chamados de TI, com visões específicas pa
 
 **Sobre os dados:** todos os dados do mock foram recriados do zero. Nenhum nome, empresa, e-mail, data ou ID do conjunto original foi preservado. Apenas o **esquema** do arquivo JSON (campos, tipos, relacionamentos e enums) foi mantido, para que a aplicação continue funcionando exatamente como projetada.
 
+## Demo
+
+
+Página inicial
+
+<img width="718" height="448" alt="Captura de tela 2026-12-04 181903" src="https://github.com/user-attachments/assets/683dd6be-92ae-4bae-bb99-fcab8be172e2" />
+
+Dashboard - Visão do Gestor
+
+https://github.com/user-attachments/assets/38ba9c03-d653-490c-8828-7c749e90b3cb
+
+Dashboard - Visão do Operador/Consultor
+
+<img width="1912" height="941" alt="Captura de tela 2026-12-04 182028" src="https://github.com/user-attachments/assets/8e477f60-580d-4970-9c34-bb386e011190" />
+
+Dashboard - Visão do Cliente
+
+<img width="1911" height="945" alt="Captura de tela 2026-12-04 182046" src="https://github.com/user-attachments/assets/e57d3e3a-d41b-4967-b919-7240312e1018" />
+
+
 ## Contexto
 
 O Just Say simula um sistema de ITSM multi-tenant, com três perfis (gestor, consultor e cliente) e cálculo de SLA baseado em prioridade. O objetivo do exercício foi praticar arquitetura orientada a features, tipagem forte de ponta a ponta e separação clara entre estado de servidor e estado de UI.
