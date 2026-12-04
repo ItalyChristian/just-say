@@ -75,44 +75,6 @@ Tempo aproximado de implementação: ~16 horas. Isso inclui a modelagem de tipos
 
 > **Nota de transparência:** o link da FDS Architecture foi mantido como referência do modelo arquitetural adotado. A estrutura desta documentação foi inspirada em READMEs de projetos open-source de referência.
 
-## Demo
-
-Página inicial
-
-<img width="837" height="549" alt="Captura de tela 2026-11-21 214613" src="https://github.com/user-attachments/assets/6c7e6f68-d81d-492a-9bb7-4698088f9619" />
-
-Dashboard - Visão do Cliente
-<img width="1362" height="631" alt="Visão-Cliente-Captura de tela 2026-11-21 221546" src="https://github.com/user-attachments/assets/89071536-6477-494f-8b66-755e965a189d" />
-
-Dashboard - Visão do Gestor
-
-https://github.com/user-attachments/assets/2a2dce00-e4c7-4a4b-9a56-276760868008
-
-
-Notificações e Chat em tempo real
-
-https://github.com/user-attachments/assets/1b802f6f-c059-4708-ab07-420b1d28907d
-
-https://github.com/user-attachments/assets/fea5a3cb-22af-4907-8b3f-60d8af856320
-
-
-Abertura de chamado
-
-https://github.com/user-attachments/assets/19350d9b-cbfe-40d4-9eeb-170b39231c4b
-
-
-Busca chamado não atribuído -> Atribuição de chamado -> Definição de categoria
-
-
-https://github.com/user-attachments/assets/1555f43f-c5ef-47d3-bf1a-840ae0b34bb4
-
-
-Resposta ao chamado -> Mudança de status
-
-
-https://github.com/user-attachments/assets/25269692-6a47-48c6-adc4-fc2b43e9d320
-
-
 ---
 
 ## Estrutura de pastas (resumo)
