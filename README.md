@@ -23,6 +23,22 @@ Dashboard - Visão do Cliente
 
 <img width="1911" height="945" alt="Captura de tela 2026-12-04 182046" src="https://github.com/user-attachments/assets/e57d3e3a-d41b-4967-b919-7240312e1018" />
 
+Abertura de Chamado
+
+https://github.com/user-attachments/assets/e73f62df-27db-4421-a4a7-97fb52aa7eeb
+
+Busca chamado não atribuído
+
+https://github.com/user-attachments/assets/db179d1c-ecbf-4773-9df0-57afb17112b3
+
+Atribuição de chamado -> Definição de categoria
+
+https://github.com/user-attachments/assets/ee89c74a-9a15-4108-b6f4-64099110cbaa
+
+Mudança de status -> Resposta ao chamado 
+
+https://github.com/user-attachments/assets/d13ebcfc-a383-40a0-ac9a-f5dfb90d85ff
+
 
 ## Contexto
 
