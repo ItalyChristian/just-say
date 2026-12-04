@@ -86,14 +86,12 @@ Dashboard - Visão do Cliente
 
 Dashboard - Visão do Gestor
 
-
-https://github.com/user-attachments/assets/1b802f6f-c059-4708-ab07-420b1d28907d
+https://github.com/user-attachments/assets/2a2dce00-e4c7-4a4b-9a56-276760868008
 
 
 Notificações e Chat em tempo real
 
-https://github.com/user-attachments/assets/2a2dce00-e4c7-4a4b-9a56-276760868008
-
+https://github.com/user-attachments/assets/1b802f6f-c059-4708-ab07-420b1d28907d
 
 https://github.com/user-attachments/assets/fea5a3cb-22af-4907-8b3f-60d8af856320
 
@@ -138,3 +136,86 @@ src/
 │   └── styles/             # theme.css.ts, tokens, badge-base.css.ts
 └── layout/                 # AppShell, Subheading, Navbar
 ```
+
+## Melhorias planejadas
+
+---
+
+### Gaps de requisito (não implementados)
+
+#### 1. Autenticação real
+**Gap:** o sistema **não possui autenticação de verdade**. A tela inicial (`/`) permite selecionar um perfil (gestor, consultor ou cliente) a partir de uma lista mockada, e a sessão é persistida em `localStorage`. Não há login, senha, JWT, OAuth, refresh token ou controle de sessão no backend.
+
+**Por que ficou de fora:** o desafio tinha como foco a área de chamados em React, e a autenticação exigiria um backend real (fora do escopo do mock). A escolha foi **simular a sessão** para permitir que o avaliador testasse os três perfis rapidamente.
+
+**O que seria feito:** integrar com um provedor de auth (NextAuth/Auth.js ou backend próprio), com rotas protegidas por middleware, e o `AuthContext` passaria a consumir o token real em vez do `localStorage`.
+
+#### 2. Visão consolidada do chamado para o cliente
+**Gap:** o requisito menciona que a cliente Helena *"quer entender o que aconteceu sem ter que ler tudo de novo"*. A implementação atual exibe a **conversa completa** no chat, mas **não há uma visão consolidada** (timeline de status, resumo do que mudou, histórico de atribuições) que permita ao cliente entender o andamento sem ler todas as mensagens.
+
+**Por que ficou de fora:** priorizei a conversa em tempo real e a distinção entre mensagem pública e nota interna. A timeline consolidada ficou para uma segunda iteração.
+
+**O que poderia ser feito:** uma aba ou seção "Histórico" no `ChatPanel` (visível apenas para o cliente), com:
+- Linha do tempo de status (aberto → em atendimento → resolvido → fechado).
+- Última resposta do consultor em destaque.
+- Resumo do "estado atual" no topo.
+- Filtro para "só mostrar o que mudou desde a última visita".
+
+#### 3. Internacionalização (i18n)
+**Gap:** o sistema está **apenas em português**, mas existem clientes em Lisboa (`pt-PT`) e Chicago (`en-US`). O `locale` do usuário é armazenado no `User`, mas **não é usado** para traduzir a interface.
+
+**Por que ficou de fora:** o esforço de i18n (extrair strings, configurar `next-intl` ou `react-i18next`, traduzir para `en-US`) é alto e não estava no caminho crítico do desafio.
+
+**O que seria feito:** adotar `next-intl` (compatível com Server Components) e extrair todas as strings para arquivos de tradução (`pt-BR.json`, `pt-PT.json`, `en-US.json`).
+
+---
+
+### Melhorias de polimento (funcionais, mas refináveis)
+
+#### 4. Definição de categoria na abertura de chamado
+**Situação atual:** o formulário de criação de chamado exige que o **cliente escolha uma categoria** (ex: "Acesso e senhas", "ERP", "Rede e VPN"). O requisito, porém, menciona que o cliente **não deveria precisar saber** o que é categoria, grupo de atendimento ou prioridade interna.
+
+**Por que mantivemos assim:** o próprio requisito também menciona que a Helena *"às vezes abre um chamado novo que é o mesmo problema de um que já está fechado"*. Para permitir esse comportamento (sugerir chamados similares, redirecionar para o antigo), o sistema precisa de **algum nível de categorização**.
+
+**O que poderia ser feito:** substituir o select de categoria por uma **classificação automática** (baseada no texto do título/descrição, via NLP ou palavras-chave) ou uma **sugestão inteligente** ("Parece que você já abriu um chamado similar sobre isso. Deseja reabrir?"). A categoria ficaria oculta para o cliente e seria atribuída pelo backend.
+
+#### 5. Alteração de status com modal e evidências
+**Situação atual:** o botão "Mudar Status" no `ChatHeader` usa **inputs inline** (select de status + motivo). O fluxo é funcional, mas o motivo é **obrigatório** para qualquer mudança de status, o que gera atrito (ex: "Em atendimento" → "Resolvido" pedir motivo pode ser redundante).
+
+**O que seria feito:**
+- Transformar o fluxo em um **modal** (mais espaço para justificativa, confirmação clara).
+- **Permitir anexar evidências** (ex: print de tela, log) opcionalmente.
+- **Refinar a matriz de transições**: algumas mudanças de status não deveriam exigir motivo (ex: "Em atendimento" → "Aguardando cliente" é autoexplicativo). Outras deveriam (ex: "Resolvido" → "Reaberto" exige justificativa).
+- Adicionar **validação contextual** (ex: não permitir "Fechado" sem "Resolvido" antes).
+
+#### 6. Carga da Equipe (visão do gestor)
+**Situação atual:** a seção "Carga da Equipe" mostra cada consultor com uma barra de progresso relativa ao **maior volume da equipe** (normalização). Funciona, mas o significado da barra não é autoexplicativo: uma barra em 85% significa "85% do maior volume", não "85% da capacidade do consultor".
+
+**O que poderia feito:**
+- Definir uma **capacidade máxima por consultor** (ex: 20 chamados simultâneos) e mostrar a barra em relação a essa capacidade.
+- Adicionar **alertas visuais** (vermelho = acima da capacidade, amarelo = no limite, verde = ocioso).
+- Mostrar **tendência** (quantos chamados o consultor resolveu nas últimas 24h) para dar contexto.
+
+#### 7. Estilização da tela de "Novo Chamado" e botões de navegação
+**Situação atual:** a tela de "Novo Chamado" e os botões "Voltar para a Dashboard" / "Voltar para a fila" são **funcionais**, mas a estilização não ficou consistente com o restante do sistema (espaçamento, alinhamento, hierarquia visual).
+
+**O que seria feito:** revisar o layout da tela de criação (formulário em duas colunas, agrupamento lógico de campos) e padronizar os botões de navegação em um componente `BackButton` com tamanho, cor e ícone consistentes.
+
+#### 8. Cobertura completa de fuso horário
+**Situação atual:** as melhorias de fuso horário foram implementadas no **Header principal** (`Subheading`) e no **cabeçalho do chat** (`ChatHeader`), exibindo a abreviação do fuso (ex: `BRT`, `WET`) ao lado das datas.
+
+**O que falta:** outros locais ainda exibem datas sem indicação explícita de fuso:
+- **Lista de chamados** (`TicketList`): o prazo na sidebar não mostra o fuso.
+- **Tabela do gestor** (`TicketsTable`): a coluna de SLA não mostra o fuso.
+- **Notificações**: o horário das notificações não exibe o fuso.
+
+**O que seria feito:** aplicar o `formatDateTimeWithTz` em todos os pontos que exibem data/hora, garantindo consistência global.
+
+> 📸 **Nota sobre os prints:** as imagens e vídeos anexados ao README foram capturados **antes** da implementação das melhorias de fuso horário e do sistema de notificações. Por isso, eles não refletem o estado atual do repositório.
+
+#### 9. Centralização de erros e feedbacks
+**Situação atual:** os erros de API são tratados com `console.error` e, em alguns casos, com `toast.error`. Não há um **padrão visual unificado** para erros de formulário, erros de rede e estados vazios.
+
+**O que seria feito:** criar um `ErrorBoundary` global + um componente `ErrorState` reutilizável, e padronizar os toasts de erro (com ação "tentar novamente").
+
+---
