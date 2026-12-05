@@ -35,7 +35,7 @@ Atribuição de chamado -> Definição de categoria
 
 https://github.com/user-attachments/assets/ee89c74a-9a15-4108-b6f4-64099110cbaa
 
-Mudança de status -> Resposta ao chamado 
+Mudança de status -> Resposta ao chamado e atualização em tempo real
 
 https://github.com/user-attachments/assets/d13ebcfc-a383-40a0-ac9a-f5dfb90d85ff
 
